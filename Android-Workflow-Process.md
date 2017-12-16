@@ -34,6 +34,14 @@ http://nvie.com/posts/a-successful-git-branching-model/
 6. Proceed on doing a sanity test and/or following test cases to make sure that the bug does not occur again and or to check if you have broke another function.
 7. Make sure that every testing that you have conducted are successful. (Write down a note if you have to)
 
+## How to check a bug
+1. Analyze the problem and start asking `Why` questions about why is it happening, why is it like this, etc.
+2. Then add a logger to be able to check if the datas are going smoothly.
+3. Add a break point if you must.
+4. Proceed on Re - doing some sanity test in order to reproduce the bug and to avoid other bugs that haven't been found yet.
+5. Once you have confirmed the bug and was able to discover bug as well, write it down to note it.
+6. Proceed on fixing.
+
 ## How to write a PR
 1. If everything mentioned above is done, proceed on adding every files that you have updated.
 2. Commit it by adding a summarized commit message. e.g. "Fixed login api call error".
@@ -49,4 +57,10 @@ http://nvie.com/posts/a-successful-git-branching-model/
 3. Verify that there is no missing piece, if there is proceed back on "How to fix a bug `correctly` , what to check" steps.
 4. Comment on the PR and add the link of the issue that is related to the pull request itself.
 5. If you have any updates regarding the pull request, make sure to go through the additional information on organizing a pull request as stated above.
+
+## What to verify in a PR
+1. Check the file changed section to see the changes that has been made, use the view option to be able to have a clear view of the class.
+2. Start asking `Why` questions to yourself with regards to the changes and to understand what's happening and what is the process within the whole class and not just the method itself and why it needs to be there/done.
+3. Make sure that you have not missed a thing, if you do assign the PR to the reviewer and comment about the changes and link a ticket to it if you must.
+
 
