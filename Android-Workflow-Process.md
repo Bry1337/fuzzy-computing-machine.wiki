@@ -19,6 +19,10 @@ http://nvie.com/posts/a-successful-git-branching-model/
 3. Once the feature is done, add a javadoc comment on each and every method of the class that you have updated/added that explains what the method is doing.
 4. Follow a proper test case and do a sanity test to verify that you have not broke anything while doing the whole implementation of this new feature.
 
+## Working on a HotFix
+1. Hotfix branches are created from the master branch. If the current production release is running live and there's a bug that has been encountered, and the develop branch is still unstable. We may need to branch off from master to a hotfix branch to be able to fix the problem.
+2. When finished, the bugfix needs to be merged back into master, but also needs to be merged back into develop, in order to safeguard that the bugfix is included in the next release as well. This is completely similar to how release branches are finished.
+
 ## What I need to check before committing my work
 1. As mentioned in previous steps, follow a proper test cases.
 2. Though the proper test case may pass, proceed on verifying that the methods does not collide with other methods that may become a bug in the future.
